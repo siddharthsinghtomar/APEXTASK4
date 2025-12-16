@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Listing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🛒 Product Listing</h1>
+    <p>Filter & Sort Products</p>
+</header>
+
+<section class="controls">
+    <select id="categoryFilter">
+        <option value="all">All Categories</option>
+        <option value="electronics">Electronics</option>
+        <option value="fashion">Fashion</option>
+        <option value="books">Books</option>
+    </select>
+
+    <select id="priceFilter">
+        <option value="all">All Prices</option>
+        <option value="low">Below ₹500</option>
+        <option value="mid">₹500 - ₹2000</option>
+        <option value="high">Above ₹2000</option>
+    </select>
+
+    <select id="sortFilter">
+        <option value="">Sort By</option>
+        <option value="priceLow">Price: Low to High</option>
+        <option value="priceHigh">Price: High to Low</option>
+        <option value="rating">Rating</option>
+    </select>
+</section>
+
+<section class="products" id="productList"></section>
+
+<script src="script.js"></script>
+</body>
+</html>
